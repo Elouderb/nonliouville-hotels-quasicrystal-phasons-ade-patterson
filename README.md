@@ -1,6 +1,12 @@
 # Non-Liouville All-Orders C-infinity-Flat Hilbert's Hotels, Fibonacci-Tribonacci-Penrose Quasicrystal Stealth Phasons, ADE Root-Lattice Kac-Support Laws, and Infinite 2D-8D O(d)-Non-Congruent Patterson Twins
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25768464.svg)](https://doi.org/10.5281/zenodo.25768464)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2902--7856-A6CE39?logo=orcid)](https://orcid.org/0009-0003-2902-7856)
+[![Paper License: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](LICENSE-PAPER.txt)
+[![Code License: GPL v3](https://img.shields.io/badge/Code-GPLv3-blue.svg)](LICENSE)
+
 **Author:** Ethan Louderback ([ORCID: 0009-0003-2902-7856](https://orcid.org/0009-0003-2902-7856))  
+**Zenodo DOI:** [10.5281/zenodo.25768464](https://doi.org/10.5281/zenodo.25768464) ([Zenodo Record](https://zenodo.org/records/25768464))  
 **MSC (2020):** Primary 11J82, 52C23, 17B22, 52C20; Secondary 11J81, 11R06, 11B85, 42A38, 11H06  
 **Manuscript PDF:** [`paper/main.pdf`](paper/main.pdf)  
 **Parent Research Archive:** [`Elouderb/operator_theory` (`65939e6`)](https://github.com/Elouderb/operator_theory/tree/65939e6)
@@ -84,7 +90,9 @@ Lean 4 / Mathlib project at pinned commit `65939e6`.
   title  = {Non-Liouville All-Orders C-infinity-Flat Hilbert's Hotels, Fibonacci-Tribonacci-Penrose Quasicrystal Stealth Phasons, ADE Root-Lattice Kac-Support Laws, and Infinite 2D-8D O(d)-Non-Congruent Patterson Twins},
   year   = {2026},
   month  = {dec},
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25768464},
   url    = {https://github.com/Elouderb/nonliouville-hotels-quasicrystal-phasons-ade-patterson},
-  note   = {Preprint; ORCID: 0009-0003-2902-7856}
+  note   = {Zenodo Preprint (DOI: 10.5281/zenodo.25768464); ORCID: 0009-0003-2902-7856}
 }
 ```
